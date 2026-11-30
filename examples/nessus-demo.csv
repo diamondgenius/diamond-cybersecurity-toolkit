@@ -1,0 +1,5 @@
+Plugin ID,CVE,Risk,Host,Protocol,Port,Name,Description,Solution
+100001,,High,192.0.2.10,tcp,443,Demo outdated component,Synthetic example only,Upgrade after validation
+100001,,High,192.0.2.10,tcp,443,Demo outdated component,Synthetic duplicate,Upgrade after validation
+100002,,Medium,192.0.2.20,tcp,443,Demo configuration finding,Synthetic example only,Review configuration
+100003,,None,192.0.2.20,tcp,0,Demo information,Synthetic informational finding,Review if relevant
